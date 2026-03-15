@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { logout } from '../store/authSlice';
 
-const Sidebar = () => {
+
     const dispatch = useDispatch();
     const navigate = useNavigate();
 
